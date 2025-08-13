@@ -1,0 +1,234 @@
+* {
+  * {
+    box-sizing: border-box;
+  }
+}
+
+body {
+  background-color: #F0F2F5;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.oculto {
+  display: none !important;
+}
+
+.form-login {
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  width: 300px;
+  height: 350px;
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    height: 90%;
+
+    div {
+      width: 100%;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: 10px 0;
+
+      label {
+        position: absolute;
+        top: 50%;
+        left: 60%;
+        translate: -150px -40%;
+        transition: translate 1s, scale 1s;
+      }
+
+      input {
+        padding: 10px;
+        border: none;
+        border-bottom: 2px solid #4CAF50;
+        border-radius: 4px;
+        outline: 2px solid white;
+        background-color: transparent;
+        transition: outline-color 9ms, border-bottom 9ms;
+        font-size: 1.2em;
+      }
+
+      input:focus {
+        outline-color: #4CAF50;
+        border-bottom: none;
+      }
+
+      input:focus+label,
+      input:valid+label {
+        translate: -150px -30px;
+        scale: .9;
+        background-color: white;
+      }
+    }
+
+  }
+
+  button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    width: 40%;
+    font-size: 1.2em;
+  }
+
+  button:hover {
+    background-color: #45a049;
+    transform: scale(1.03);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+  }
+
+  p {
+    margin-top: 10px;
+    font-size: .9em;
+  }
+
+  #link-registro {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+  }
+}
+
+.form-registro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 60%;
+  height: 60%;
+  background-color: white;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+
+  h1 {
+    font-size: 2.5em;
+    color: #333;
+    letter-spacing: 1px;
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    height: 90%;
+
+    .contenedor-divs {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-rows: repeat(2, auto);
+      margin: 10px 0;
+      width: auto;
+      height: 50%;
+
+
+      .input {
+        display: flex;
+        position: relative;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+
+        label {
+          position: absolute;
+          top: 50%;
+          left: 60%;
+          translate: -100px -40%;
+          transition: translate 1s, scale 1s;
+        }
+
+        input {
+          width: 90%;
+          padding: 10px;
+          border: none;
+          border-bottom: 2px solid #4CAF50;
+          border-radius: 4px;
+          outline: 2px solid white;
+          background-color: transparent;
+          transition: outline-color 9ms, border-bottom 9ms;
+          font-size: 1em;
+        }
+
+        input:focus {
+          outline-color: #4CAF50;
+          border-bottom: none;
+        }
+
+        input:focus+label,
+        input:valid+label {
+          translate: -100px -30px;
+          scale: .9;
+          background-color: white;
+        }
+
+      }
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      width: 40%;
+      font-size: 1.2em;
+    }
+
+    button:hover {
+      background-color: #45a049;
+      transform: scale(1.03);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      transition: 0.3s ease;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 1em;
+    }
+
+    #link-login {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+  }
+}
+a:hover{
+  cursor: pointer;
+}

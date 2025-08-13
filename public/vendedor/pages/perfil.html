@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Wilfredo Ramos</title>
+  <link rel="stylesheet" href="/vendedor/css/perfil.css">
+  <link rel="stylesheet" href="/vendedor/css/productos.css">
+  <script src="https://kit.fontawesome.com/c4b59a1124.js" crossorigin="anonymous"></script>
+</head>
+
+<body>  
+
+  <section class="perfil" id="admin">
+    <div class="usuario">
+      <p>Wilfredo Ramos</p>
+      <img src="../img/Soldado.jpg" alt="usuario">
+      <section class="navegacion">
+        <button id="perfil">PERFIL</button>
+        <button id="pedidos">PEDIDOS</button>
+        <button id="inventario">INVENTARIO</button>
+        <button id="productos">PRODUCTOS</button>
+        <button id="ventas">VENTAS</button>
+      </section>
+    </div>
+    <div class="botones">
+      <button id="cerrar-sesion" type="button">Cerrar sesión</button>
+    </div>
+  </section>
+
+  <main id="main" class="ventanas">
+    <!-- INICIO DEL CONTENIDO PRINCIPAL -->
+    <div class="container" id="container-principal">
+      <header>
+        <h1>Dashboard de Ventas</h1>
+        <p class="date">Actualizado: <span id="current-date"></span></p>
+      </header>
+
+      <div class="grid">
+        <div class="card" onclick="animateValue(this)">
+          <p class="card-title">Ventas Totales</p>
+          <p class="card-value">$24,580</p>
+          <p class="card-change positive">↑ 12.5% respecto al mes anterior</p>
+        </div>
+
+        <div class="card" onclick="animateValue(this)">
+          <p class="card-title">Órdenes</p>
+          <p class="card-value">142</p>
+          <p class="card-change positive">↑ 8.3% respecto al mes anterior</p>
+        </div>
+
+        <div class="card" onclick="animateValue(this)">
+          <p class="card-title">Promedio por Orden</p>
+          <p class="card-value">$173</p>
+          <p class="card-change negative">↓ 2.1% respecto al mes anterior</p>
+        </div>
+
+        <div class="card" onclick="animateValue(this)">
+          <p class="card-title">Tasa de Conversión</p>
+          <p class="card-value">3.2%</p>
+          <p class="card-change positive">↑ 0.5% respecto al mes anterior</p>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        <div class="chart-header">
+          <h2 class="chart-title">Ingresos Mensuales</h2>
+          <div class="chart-tabs">
+            <button class="tab active" onclick="changePeriod(this, 'month')">Mes</button>
+            <button class="tab" onclick="changePeriod(this, 'week')">Semana</button>
+            <button class="tab" onclick="changePeriod(this, 'day')">Día</button>
+          </div>
+        </div>
+        <div class="chart" id="chart">
+          <div class="bar" style="height: 60%">
+            <span class="bar-value">$3.2k</span>
+            <span class="bar-label">Ene</span>
+          </div>
+          <div class="bar" style="height: 75%">
+            <span class="bar-value">$4.1k</span>
+            <span class="bar-label">Feb</span>
+          </div>
+          <div class="bar" style="height: 45%">
+            <span class="bar-value">$2.8k</span>
+            <span class="bar-label">Mar</span>
+          </div>
+          <div class="bar" style="height: 90%">
+            <span class="bar-value">$5.5k</span>
+            <span class="bar-label">Abr</span>
+          </div>
+          <div class="bar" style="height: 65%">
+            <span class="bar-value">$3.8k</span>
+            <span class="bar-label">May</span>
+          </div>
+          <div class="bar" style="height: 100%">
+            <span class="bar-value">$6.2k</span>
+            <span class="bar-label">Jun</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="recent-orders" style="margin-top: 2rem;">
+        <h2 class="orders-title">Órdenes Recientes</h2>
+        <div class="order-item">
+          <div class="order-info">
+            <h3>#ORD-001</h3>
+            <p>María González • Hace 2 horas</p>
+          </div>
+          <p class="order-amount">$245</p>
+        </div>
+        <div class="order-item">
+          <div class="order-info">
+            <h3>#ORD-002</h3>
+            <p>Carlos Rodríguez • Hace 3 horas</p>
+          </div>
+          <p class="order-amount">$189</p>
+        </div>
+        <div class="order-item">
+          <div class="order-info">
+            <h3>#ORD-003</h3>
+            <p>Ana Martínez • Hace 5 horas</p>
+          </div>
+          <p class="order-amount">$320</p>
+        </div>
+      </div>
+    </div>
+    <!-- FIN DEL CONTENIDO PRINCIPAL -->
+
+    <!-- INICIO DEL CONTENEDOR MODAL -->
+    <div class="contenedor-de-modales" id="container-modal"></div>
+    <!-- FIN DEL CONTENEDOR MODAL -->
+
+  </main>
+
+  <script src="/vendedor/js/perfil.js"></script>
+  
+
+</body>
+
+</html>

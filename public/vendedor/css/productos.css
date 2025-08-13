@@ -1,0 +1,115 @@
+.oculta {
+  display: none !important;
+}
+
+.contenedor-productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 2rem;
+  margin-top: 4.5rem;
+  margin-left: auto;
+  margin-right: auto;
+
+  .producto-card {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .contenedor-img {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      /* ratio 16:9 para imagen más estándar y no tan alta */
+      overflow: hidden;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .producto-nombre {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .producto-precio {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #1a202c;
+    }
+
+    .producto-peso {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #718096;
+    }
+
+    .producto-tipo-peso {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #718096;
+    }
+
+    .producto-unidad {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #718096;
+    }
+
+    .producto-envase {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: #718096;
+    }
+
+    .producto-categoria {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #718096;
+    }
+
+    .producto-descripcion {
+      font-size: 0.875rem;
+      color: #4a5568;
+      margin-top: 0.5rem;
+    }
+
+    .btn-eliminar {
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      font-size: 0.875rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      background-color: #dc2626;
+      color: white;
+    }
+
+    .btn-eliminar:hover {
+      background-color: #b91c1c;
+      transform: scale(1.03);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+  }
+}

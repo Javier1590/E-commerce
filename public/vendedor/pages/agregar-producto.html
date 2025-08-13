@@ -1,0 +1,146 @@
+<!-- COMIENZO DE AGREGAR PRODUCTO -->
+
+<head>
+  <link rel="stylesheet" href="/vendedor/css/agregar-productos.css">
+</head>
+
+<form id="formulario-producto" method="post" enctype="multipart/form-data" class="formulario-agregar">
+  <h1>Agregar Producto 📦</h1>
+
+  <div class="contenedor-form-grup">
+<!-- nombre -->
+    <div class="form-group">
+      <input type="text" id="nombre" name="nombre" required>
+      <label for="nombre">Nombre</label>
+    </div>
+<!-- descripcion -->
+    <div class="form-group">
+      <input type="text" id="descripcion" name="descripcion" required>
+      <label for="descripcion">Descripción</label>
+    </div>
+<!-- categoria -->
+    <div class="form-group">
+      <select id="categoria" name="categoria_id" required>
+        <option value="">Selecciona una categoría</option>
+        <option value="1">Leche</option>
+        <option value="2">Queso</option>
+        <option value="3">Yogur</option>
+        <option value="4">Crema</option>
+        <option value="5">Mantequilla</option>
+        <option value="6">Postres Lácteos</option>
+        <option value="7">Leches Alternativas</option>
+      </select>
+    </div>
+<!-- subcategoria -->
+    <div class="form-group">
+      <select name="subcategoria_id" id="subcategoria" required>
+        <option value="">Selecciona una etiqueta</option>
+      </select>
+    </div>
+<!-- peso -->
+    <div class="form-group">
+      <select name="tipo_peso" id="tipo_peso" required>
+        <option value="">Selecciona un peso</option>
+        <option value="1">GR</option>
+        <option value="2">KL</option>
+        <option value="3">LB</option>
+        <option value="4">LT</option>
+        <option value="5">OZ</option>
+      </select>
+      <input type="number" id="peso" name="peso" required>
+    </div>
+<!-- envase -->
+    <div class="form-group">
+      <select name="envase" id="envase" required>
+        <option value="">Selecciona un envase</option>
+        <option value="1">Sellado</option>
+        <option value="2">Vidrio</option>
+        <option value="3">Plastico</option>
+        <option value="4">Carton</option>
+        <option value="5">Papel</option>
+      </select>
+    </div>
+<!-- unidad -->
+    <div class="form-group">
+      <input type="number" id="unidad" name="unidad" required>
+      <label for="unidad">Unidad</label>
+    </div>
+<!-- fecha_creacion -->
+    <div class="form-group">
+      <input type="date" id="fecha_creacion" name="fecha_creacion" required>
+      <label for="fecha_creacion">Fecha de creación</label>
+    </div>
+<!-- fecha_vencimiento -->
+    <div class="form-group">
+      <input type="date" id="fecha_vencimiento" name="fecha_vencimiento" required>
+      <label for="fecha_vencimiento">Fecha de vencimiento</label>
+    </div>
+<!-- cantidad -->
+    <div class="form-group">
+      <input type="number" id="cantidad" name="cantidad" required>
+      <label for="cantidad">Cantidad a vender</label>
+    </div>
+<!-- instrucciones -->
+    <div class="form-group">
+      <input type="text" id="instrucciones" name="instrucciones" required>
+      <label for="instrucciones">Instrucciones</label>
+    </div>
+<!-- calorias -->
+    <div class="form-group">
+      <input type="number" id="calorias" name="calorias" required>
+      <label for="calorias">Calorias</label>
+    </div>
+<!-- grasas_totales -->
+    <div class="form-group">
+      <input type="number" id="grasas_totales" name="grasas_totales" required>
+      <label for="grasas_totales">Grasas Totales</label>
+    </div>
+<!-- grasas_saturadas -->
+    <div class="form-group">
+      <input type="number" id="grasas_saturadas" name="grasas_saturadas" required>
+      <label for="grasas_saturadas">Grasas Saturadas</label>
+    </div>
+<!-- grasas_saturadas -->
+    <div class="form-group">
+      <input type="number" id="carbohidratos" name="carbohidratos" required>
+      <label for="carbohidratos">Carbohidratos</label>
+    </div>
+<!-- carbohidratos -->
+    <div class="form-group">
+      <input type="number" id="azucar" name="azucar" required>
+      <label for="azucar">Azúcar</label>
+    </div>
+<!-- azucar -->
+    <div class="form-group">
+      <input type="number" id="proteina" name="proteina" required>
+      <label for="proteina">Proteínas</label>
+    </div>
+<!-- proteina -->
+    <div class="form-group">
+      <input type="number" id="sodio" name="sodio" required>
+      <label for="sodio">Sodio</label>
+    </div>
+<!-- sodio -->
+    <div class="form-group">
+      <input type="number" id="energia" name="energia" required>
+      <label for="energia">Energía</label>
+    </div>
+<!-- energia -->
+    <div class="form-group">
+      <input type="text" id="precio" name="precio" required>
+      <label for="precio">Precio</label>
+    </div>
+<!-- imagen -->
+    <div class="form-group">
+      <input type="file" id="imagen" name="imagen" accept="image/*" placeholder="Imagen del producto" required>
+    </div>
+  </div>
+
+  <div class="button-gruop">
+    <button type="submit" id="btn-agregar-producto" class="btn-primary">Agregar</button>
+    <button type="button" id="btn-cancelar" class="btn-secondary">Cancelar</button>
+  </div>
+
+</form>
+
+<!-- FIN DE AGREGAR PRODUCTO -->

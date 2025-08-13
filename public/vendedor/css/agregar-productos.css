@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+.formulario-agregar {
+  width: 100%;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .contenedor-form-grup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 10px 0;
+    width: 90%;
+    height: auto;
+
+    .form-group {
+      flex: 1 1 250px;
+      position: relative;
+    }
+  }
+
+  .button-gruop {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+
+    .btn-primary {
+      padding: 0.5rem 1rem;
+      border: none;
+      background-color: #3e8e41;
+      color: white;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-right: 3rem;
+      &:active {
+        background-color: #1dd826;
+        transform: scale(1);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        transition: 0.3s ease;
+      }
+      &:hover {
+        background-color: #298f2e;
+        transform: scale(1.03);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    .btn-secondary {
+      padding: 0.5rem 1rem;
+      border: none;
+      background-color: #d32f2f;
+      color: white;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-right: 3rem;
+
+      &:active {
+        background-color: #9b0a0a;
+        transform: scale(1);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        transition: 0.3s ease;
+      }
+      &:hover {
+        background-color: #b71c1c;
+        transform: scale(1.03);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      }
+    }
+  }
+}
+
+input {
+  width: 100%;
+  padding: 5px;
+  font-size: 1rem;
+  border: 2px solid #4caf50;
+  border-radius: 4px;
+  outline: 2px solid white;
+  background-color: transparent;
+  transition: outline-color 1s, border-bottom 1ms;
+  font-size: 1.2em;
+}
+
+select {
+  width: 100%;
+  padding: 5px;
+  font-size: 1rem;
+  border: 2px solid #4caf50;
+  border-radius: 4px;
+  outline: 2px solid white;
+  background-color: transparent;
+  transition: outline-color 1s, border-bottom 1ms;
+  font-size: 1.2em;
+}
+
+label {
+  position: absolute;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  left: 5px;
+  top: 5px;
+  transition: translate 0.3s, scale 0.3s;
+}
+
+input:focus {
+
+  outline-color: #4caf50;
+}
+
+input:focus+label {
+  translate: -10px -30px;
+  scale: 0.8;
+  background-color: white;
+}

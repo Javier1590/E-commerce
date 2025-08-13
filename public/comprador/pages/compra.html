@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TU CARRITO DE COMPRA</title>
+  <link rel="stylesheet" href="/comprador/css/index.css">
+  <script src="https://kit.fontawesome.com/c4b59a1124.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+   <header class="header">
+    <div class="logo">Lácteos Frescos</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li>
+          <select name="categorias" id="categorias">
+            <option value="0">Todas las categorias</option>
+            <option value="1">Leche</option>
+            <option value="2">Queso</option>
+            <option value="3">Yogur</option>
+            <option value="4">Crema</option>
+            <option value="5">Mantequilla</option>
+            <option value="6">Postres lacteos</option>
+            <option value="7">Leche alternativa</option>
+          </select>
+        </li>
+        <li><a href="#promociones">Promociones</a></li>
+        <li><a href="/comprador/loginComprador.html">Iniciar Sesión</a></li>
+        <li><a href="/vendedor/loginVendedor.html">Vendedor</a></li>
+      </ul>
+    </nav>
+    <div class="search-cart">
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar productos...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      <div class="cart-icon">
+        <i class="fa-solid fa-shopping-cart" id="cart-icon-compras"></i>
+        <span class="badge" id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedorDeCompra" id="contenedorDeCompra"></main>
+  <script src="/comprador/js/comprador.js"></script>
+  <script src="/comprador/js/compra.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Carrito de Compras</title>
+  <link rel="stylesheet" href="/comprador/css/pedidos.css">
+  <script src="https://kit.fontawesome.com/c4b59a1124.js" crossorigin="anonymous"></script>
+  <script src="https://www.paypal.com/sdk/js?client-id=AWZn-CebSWFjsnCmaPS9bmVp6q57YF_p4_3MLTj4P5c8LQbbtnbP3XXusWzGuGBVYf9wNsxXJzWlaFIO&locale=en_US&currency=USD"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Lácteos Frescos</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li>
+          <select name="categorias" id="categorias">
+            <option value="0">Todas las categorias</option>
+            <option value="1">Leche</option>
+            <option value="2">Queso</option>
+            <option value="3">Yogur</option>
+            <option value="4">Crema</option>
+            <option value="5">Mantequilla</option>
+            <option value="6">Postres lacteos</option>
+            <option value="7">Leche alternativa</option>
+          </select>
+        </li>
+        <li><a href="#promociones">Promociones</a></li>
+        <li><a href="/comprador/loginComprador.html">Iniciar Sesión</a></li>
+        <li><a href="/vendedor/loginVendedor.html">Vendedor</a></li>
+      </ul>
+    </nav>
+    <div class="search-cart">
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar productos...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      <div class="cart-icon">
+        <i class="fa-solid fa-shopping-cart" id="cart-icon-compras"></i>
+        <span class="badge" id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <h1 class="page-title">Tu Carrito de Compras</h1>
+    <div class="cart-container" id="cart-container">
+      <div class="cart-items" id="cart-items-list">
+        </div>
+
+      <div class="cart-summary" id="cart-summary">
+        <h2>Resumen del Pedido</h2>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button class="checkout-btn">Proceder al Pago</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="/comprador/js/pedidos.js"></script>
+</body>
+</html>
